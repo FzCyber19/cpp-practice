@@ -1,0 +1,11 @@
+# Compiled programs
+*.exe
+*.out
+hello
+integer_division
+operator_challenge
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
